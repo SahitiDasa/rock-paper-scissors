@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors Game</title>
+    <link rel="stylesheet" href="rpsc.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Rock Paper Scissors</h1>
+    <div class="choices">
+        <div class="choice" id="rock">
+            <img src="images/rock.png">
+        </div>
+        <div class="choice" id="paper">
+            <img src="images/paper.png">
+        </div>
+        <div class="choice" id="scissors">
+            <img src="images/scissors.png">
+        </div>
+    </div>
+    <div class="score-board">
+        <div class="board">
+            <p id="user-score">0</p>
+            <p>You</p>
+        </div>
+        <div class="board">
+            <p id="bot-score">0</p>
+            <p>Bot</p>
+        </div>
+    </div>
+    <div class="msg-container">
+        <p id="msg">Play your move</p>
+        <button class="reset">Reset</button>
+    </div>
+    <script src="rpsj.js"></script>
+</body>
+</html>
